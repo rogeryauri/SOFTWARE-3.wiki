@@ -25,7 +25,7 @@ Los requerimientos funcionales son aseveraciones de los servicios que el sistema
 •	Empresa
 Diseño de los caso de uso:
 •	Caso de uso visitante 
-diagrama:
+https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipPXoh1Ot8QPE6hF39cWefsdc9g-PGtZoUUPkKKX
 •	Caso de uso administrador
 diagrama:
 •	Caso de uso empresa 
@@ -54,17 +54,19 @@ El proceso y la documentación se van a basar en los estándares o normas que te
 B. Requerimientos de interfaz externa
 
 1. Interfaz de usuario
-•	Estándar de GUI.
-•	Distribución de la pantalla
-•	Restricciones de resolución.
-•	Estándares de botones, enlaces de navegación que aparecen en cada ventana.
-•	Estándares de mensajes de error.
-•	Fácil de ingresar.
+
+•Estándar de GUI.
+•Distribución de la pantalla
+•Restricciones de resolución.
+•Estándares de botones, enlaces de navegación que aparecen en cada ventana.
+•Estándares de mensajes de error.
+•Fácil de ingresar.
 
 2. Interfaz de hardware
-•	Periféricos soportados
-•	Naturaleza de la información
-•	Protocolos de comunicación a utilizar
+
+•Periféricos soportados
+•Naturaleza de la información
+•Protocolos de comunicación a utilizar
 
 3. Interfaz de Software
 •	Base de datos
