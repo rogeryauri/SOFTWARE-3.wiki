@@ -28,39 +28,43 @@ Diseño de los caso de uso:
 
 •Caso de uso visitante 
 
-https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipPXoh1Ot8QPE6hF39cWefsdc9g-PGtZoUUPkKKX
+https://photos.google.com/album/AF1QipP02c7SXZxtQlu8H2tLq8IzRJf9zdfEBUyCj-s6/photo/AF1QipOjSyquFfDyO63BE3WA0UnyWkx6ychaqSpFBevq
 
 •Caso de uso administrador
 
-https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipMKttUFjpNxLqNLektlrrqTjeeva4u9X6e47Jal
+https://photos.google.com/album/AF1QipMTNKIVMsOqr2B8md25YxZBKcsEP3JHKKYH_woe/photo/AF1QipPWhSUOJEFfa95LC8n4C0s5p01M0YsiU6CQA4N4
 
 •Caso de uso empresa 
 
-https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipPZoUws7Wg-Zs_AytgGgLMqjaPtI73vlnvk13zO
+https://photos.google.com/album/AF1QipOcS2sBm9pVXNVYFTcB68j8z5NWrENlyydWOQ4A/photo/AF1QipN4Oka46h0oVDJWT8e7NMK4AcCZH7YEu2vDSjYH
 
 •Caso de uso sistema
 
-https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipNbmADdn7d65SZDsmw2-pc294VSUkdqVhDuAV6s
+https://photos.google.com/album/AF1QipO701XCOMFUuSCHP0PpnzLYpZe_RNrw_F-dl6SC/photo/AF1QipNbu_fNkfL-Pj9hNNCLWNJgSb8pge3PfmUTrMFP
 
 Diseño de la entrada:
 
 •Login
 
-https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipOxKEKbGS9T7qrAWh-kbP_3OjqSo7KRuffx1rR-
-
-https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipPcnDZbZ3qd19wBefDKLxE1d5Ym687eQ1uATb5E
+https://photos.google.com/album/AF1QipPvUZjwZDHqVhuPiyhs1n-nsU6MtgqB-W6ZN3W2/photo/AF1QipOeKJfQwBNe3zF-CzgTsV6Pf6BiwrJEzFlMIAiq
 
 Requerimientos no Funcionales
 
 Los requerimientos no funcionales describen aspectos del sistema que son visibles por el usuario, este requerimiento incluye restricciones en el tiempo que se debe demorar un proceso, restricciones sobre el proceso de desarrollo y estándares.
 Los requerimientos no funcionales aplican usualmente sobre el sistema como un todo. Estos normalmente no aplican a características o servicios particulares del sistema.
 
-A.	Requerimientos impuestos por el cliente que restringe la implementación del sistema
+A.Requerimientos impuestos por el cliente que restringe la implementación del sistema
+
 •	Lenguaje de implementación:
+
 El lenguaje que se va a utilizar es Java en el id Android studio
+
 •	Plataforma en que el sistema se va a implementar:
+
 La plataforma en la que se va a implementar el sistema orientado a móvil
+
 •	Requerimiento del proceso y documentación.
+
 El proceso y la documentación se van a basar en los estándares o normas que tenemos para la realización del software.
 
 B. Requerimientos de interfaz externa
