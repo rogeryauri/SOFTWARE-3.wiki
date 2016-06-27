@@ -23,20 +23,32 @@ Los requerimientos funcionales son aseveraciones de los servicios que el sistema
 •	Administrador.
 •	visitante.
 •	Empresa
+
 Diseño de los caso de uso:
-•	Caso de uso visitante 
+
+•Caso de uso visitante 
+
 https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipPXoh1Ot8QPE6hF39cWefsdc9g-PGtZoUUPkKKX
-•	Caso de uso administrador
-diagrama:
-•	Caso de uso empresa 
-diagrama:
-•	Caso de uso sistema
- diagrama:
+
+•Caso de uso administrador
+
+https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipMKttUFjpNxLqNLektlrrqTjeeva4u9X6e47Jal
+
+•Caso de uso empresa 
+
+https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipPZoUws7Wg-Zs_AytgGgLMqjaPtI73vlnvk13zO
+
+•Caso de uso sistema
+
+https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipNbmADdn7d65SZDsmw2-pc294VSUkdqVhDuAV6s
 
 Diseño de la entrada:
 
-•	Login
-diseño:
+•Login
+
+https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipOxKEKbGS9T7qrAWh-kbP_3OjqSo7KRuffx1rR-
+
+https://photos.google.com/album/AF1QipMPW-FWH9-QFgnX_59KOKNEcgY9TAKrwnhqD284/photo/AF1QipPcnDZbZ3qd19wBefDKLxE1d5Ym687eQ1uATb5E
 
 Requerimientos no Funcionales
 
