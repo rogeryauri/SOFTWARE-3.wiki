@@ -20,9 +20,9 @@ Por lo cual el análisis de requerimiento es una característica que el sistema 
 
 Los requerimientos funcionales son aseveraciones de los servicios que el sistema debe proveer, y como el sistema debe reaccionar y comportarse con las distintas situaciones particulares.
 
-•Administrador.
-•visitante.
-•Empresa.
+* •Administrador.
+* •visitante.
+* •Empresa.
 
 **Diseño de los caso de uso:**
 
@@ -81,62 +81,62 @@ El proceso y la documentación se van a basar en los estándares o normas que te
 
 **2. Interfaz de hardware**
 
-•Periféricos soportados
-•Naturaleza de la información
-•Protocolos de comunicación a utilizar
+* •Periféricos soportados
+* •Naturaleza de la información
+* •Protocolos de comunicación a utilizar
 
-3. Interfaz de Software
-•	Base de datos
-•	Sistema operativo
+**3. Interfaz de Software**
+* •Base de datos
+* •Sistema operativo
 
-C. Requerimiento de desempeño
+**C. Requerimiento de desempeño**
 
-•	Tiempo de respuesta
-•	Describir el desempeño
-•	Describir el tiempo de utilización
-•	Especificar el número de usuarios concurrentes
-•	Especificar el número de operaciones concurrentes
+* •	Tiempo de respuesta
+* •	Describir el desempeño
+* •	Describir el tiempo de utilización
+* •	Especificar el número de usuarios concurrentes
+* •	Especificar el número de operaciones concurrentes
 
-D. Requerimiento de Tolerancia a Fallas
-•	Posibles pérdidas de información
-•	Daño de información
-•	Indicar acciones potencialmente peligrosas que deben ser prevenidas
-•	Identificar políticas de mantenimiento de información
+**D. Requerimiento de Tolerancia a Fallas**
+* •	Posibles pérdidas de información
+* •	Daño de información
+* •	Indicar acciones potencialmente peligrosas que deben ser prevenidas
+* •	Identificar políticas de mantenimiento de información
 
-E. Requerimiento de Seguridad
-•	Protección de la información
-•	Utilización del sistema de forma correcta
-•	Definir la autenticación o autorización del ingreso de los usuarios al sistema
+****E. Requerimiento de Seguridad****
+* •	Protección de la información
+* •	Utilización del sistema de forma correcta
+* •	Definir la autenticación o autorización del ingreso de los usuarios al sistema
 
-F. Requerimiento de calidad de Software (usuario).
+**F. Requerimiento de calidad de Software (usuario).**
 
-•	Disponibilidad.
-•	Eficiencia en el manejo de recursos.
-•	Flexibilidad para adicionar requerimientos al producto.
-•	Integridad.
-•	Interoperabilidad.
-•	Confiabilidad .
-•	Robustez.
-•	Usabilidad: El aplicativo móvil va a ser amigable con el usuario.
-•	Instalación.
+* •	Disponibilidad.
+* •	Eficiencia en el manejo de recursos.
+* •	Flexibilidad para adicionar requerimientos al producto.
+* •	Integridad.
+* •	Interoperabilidad.
+* •	Confiabilidad .
+* •	Robustez.
+* •	Usabilidad: El aplicativo móvil va a ser amigable con el usuario.
+* •	Instalación.
 
-G. Requerimiento de Calidad de Software (desarrollador)
-•	Mantenibilidad.
-•	Portabilidad.
-•	Reusabilidad.
-•	Facilitar pruebas.
+**G. Requerimiento de Calidad de Software (desarrollador)**
+* •	Mantenibilidad.
+* •	Portabilidad.
+* •	Reusabilidad.
+* •	Facilitar pruebas.
 
-H. Requerimiento de operación	
+**H. Requerimiento de operación**	
 
-•No aumentar la capacidad funcional
+* •No aumentar la capacidad funcional
 
-•Restricciones de diseño relacionado con pseudo requerimientos
+* •Restricciones de diseño relacionado con pseudo requerimientos
 
 	Estilo de arquitectura.
 	Plataforma de operación.
 	herramientas.
 
-•Restricciones de implementación relacionado con pseudo requerimientos.
+* •Restricciones de implementación relacionado con pseudo requerimientos.
 
 	Lenguaje.
 	Librerías.
