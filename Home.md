@@ -9,22 +9,22 @@ Por ello la aplicación que se implementara será muy necesario y útil ya que u
 Además será de importancia que el usuario califique a las diferentes zonas turísticas marcando las estrellas que será visualizado en el sistema, lo cual permitirá saber qué zona es la más atractiva, ya que será la más visitada y por ello será beneficioso para la población en forma de que existirá ingreso económico en esa parte ya sea en la venta de los exquisitos platos típicos, alojamientos en hoteles, etc. Y si es una zona con menos estrellas es porque es la menos atractiva y ello permitirá a que se realice mejora del lugar.
 El sistema recopilara la información a partir de la cantidad del número de estrellas (1 al 4 estrellas) que califique el visitante a las diferentes zonas, con lo cual se realizara un algoritmo de similitud que será capaz de permitir al visitante conocer a las personas similares o que más se parezcan al él (ella), ya sea en gustos y preferencias, a partir de la calificación de zonas por la cantidad de estrellas que le dé dicho visitante.
 
-ANALISIS DE REQUERIMIENTO
+**ANALISIS DE REQUERIMIENTO**
 
 Para el análisis de requerimiento vamos a tomar como definición la información que brinda el instituto de ingeniería electrónica y eléctrica (IEEE).Dicha definición narra que el análisis de requerimientos tiene cono necesidad resolver un problema o alcanzar un objetivo.
 El resultado del análisis de requerimiento permite conocer a la organización o a lo que se quiere estudiar en un 100%, esta salida hace posible el inicio de la segunda gran etapa en el proceso de construcción del software conocido como “modelo de construcción del software”, desde el análisis de requerimientos hasta la puesta en marcha del sistema. 
 La etapa de análisis de requerimientos permite el análisis de las funciones y/o requerimientos de todos aquellos elementos que interactúan con la solución informática. Esta etapa permite satisfacer las necesidades exactas del usuario. El análisis de requerimientos marca el inicio de la construcción técnica formal del sistema informático basado en el Proceso Unificado, donde la Herramienta CASE Rational Rose que se utiliza en esta etapa marcan un modelo claro, estándar y preciso, como punto de partida para la construcción de la solución informática.
 Por lo cual el análisis de requerimiento es una característica que el sistema debe tener para ser aceptada por el cliente, por esa razón a continuación vamos a presentar el análisis de requerimiento.
 
-Requerimientos Funcionales
+**Requerimientos Funcionales**
 
 Los requerimientos funcionales son aseveraciones de los servicios que el sistema debe proveer, y como el sistema debe reaccionar y comportarse con las distintas situaciones particulares.
 
-•	Administrador.
-•	visitante.
-•	Empresa
+•Administrador.
+•visitante.
+•Empresa.
 
-Diseño de los caso de uso:
+**Diseño de los caso de uso:**
 
 •Caso de uso visitante 
 
@@ -42,44 +42,44 @@ http://imageshack.com/a/img923/931/gDoHyE.jpg
 
 http://imageshack.com/a/img924/6962/azhGhy.jpg
 
-Diseño de la entrada:
+**Diseño de la entrada:**
 
 •Login
 
 http://imageshack.com/a/img923/3724/wEfQ3z.jpg
 http://imageshack.com/a/img922/9074/zOMXg4.jpg
 
-Requerimientos no Funcionales
+**Requerimientos no Funcionales**
 
 Los requerimientos no funcionales describen aspectos del sistema que son visibles por el usuario, este requerimiento incluye restricciones en el tiempo que se debe demorar un proceso, restricciones sobre el proceso de desarrollo y estándares.
 Los requerimientos no funcionales aplican usualmente sobre el sistema como un todo. Estos normalmente no aplican a características o servicios particulares del sistema.
 
-A.Requerimientos impuestos por el cliente que restringe la implementación del sistema
+**A.Requerimientos impuestos por el cliente que restringe la implementación del sistema**
 
-•	Lenguaje de implementación:
+**•Lenguaje de implementación:**
 
 El lenguaje que se va a utilizar es Java en el id Android studio
 
-•	Plataforma en que el sistema se va a implementar:
+**•Plataforma en que el sistema se va a implementar:**
 
 La plataforma en la que se va a implementar el sistema orientado a móvil
 
-•	Requerimiento del proceso y documentación.
+**•Requerimiento del proceso y documentación.**
 
 El proceso y la documentación se van a basar en los estándares o normas que tenemos para la realización del software.
 
-B. Requerimientos de interfaz externa
+**B. Requerimientos de interfaz externa**
 
-1. Interfaz de usuario
+**1. Interfaz de usuario**
 
-•Estándar de GUI.
-•Distribución de la pantalla
-•Restricciones de resolución.
-•Estándares de botones, enlaces de navegación que aparecen en cada ventana.
-•Estándares de mensajes de error.
-•Fácil de ingresar.
+* •Estándar de GUI.
+* •Distribución de la pantalla
+* •Restricciones de resolución.
+* •Estándares de botones, enlaces de navegación que aparecen en cada ventana.
+* •Estándares de mensajes de error.
+* •Fácil de ingresar.
 
-2. Interfaz de hardware
+**2. Interfaz de hardware**
 
 •Periféricos soportados
 •Naturaleza de la información
