@@ -1,4 +1,4 @@
-APLICACIÓN MOVIL PARA LA SINCRONIZACION DE DATOS BASADO EN LA INTELIGENCIA COLECTIVA APLICADO A LAS ZONAS TURISTICAS
+**APLICACIÓN MOVIL PARA LA SINCRONIZACION DE DATOS BASADO EN LA INTELIGENCIA COLECTIVA APLICADO A LAS ZONAS TURISTICAS**
 
 En la actualidad el tema de turismo se ha puesto de moda y más aún cuando nuestro país cuenta con una maravilla mundial (Machu Picchu-Cusco), Cada año arriban extranjeros a nuestro país a través de los diferentes aeropuertos internacionales para visitarlo con fines turísticos y cada vez las cifras siguen creciendo, como es lógico todos estos turistas o la mayoría de estos arriban a nuestro aeropuerto internacional Jorge Chávez el cual se encuentra en nuestra ciudad capital.
 Negocios que se vinculan a ofrecer diferentes servicios turísticos, servicios como los City Tour (Circuitos Turísticos-Guiados en un Determinado Lugar) son imprescindibles. Pero la investigación que se realizara se basara en una de las regiones del Perú, Región Andahuaylas por lo que se vio la deficiencia de existir sistemas basados en móvil que brindan información sobre las maravillosas zonas turísticas de la provincia de Andahuaylas.
