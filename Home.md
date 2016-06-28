@@ -132,11 +132,11 @@ El proceso y la documentación se van a basar en los estándares o normas que te
 
 * •Restricciones de diseño relacionado con pseudo requerimientos
 
-_Estilo de arquitectura._
-_Plataforma de operación._
-_herramientas._
+        * Estilo de arquitectura.
+        * Plataforma de operación.
+        * herramientas.
 
 * •Restricciones de implementación relacionado con pseudo requerimientos.
 
-_Lenguaje._
-_Librerías._
+       * Lenguaje.
+       * Librerías.
