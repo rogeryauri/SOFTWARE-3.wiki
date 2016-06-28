@@ -28,25 +28,26 @@ Diseño de los caso de uso:
 
 •Caso de uso visitante 
 
-https://photos.google.com/album/AF1QipP02c7SXZxtQlu8H2tLq8IzRJf9zdfEBUyCj-s6/photo/AF1QipOjSyquFfDyO63BE3WA0UnyWkx6ychaqSpFBevq
+http://imageshack.com/a/img923/7480/yeuZAu.jpg
 
 •Caso de uso administrador
 
-https://photos.google.com/album/AF1QipMTNKIVMsOqr2B8md25YxZBKcsEP3JHKKYH_woe/photo/AF1QipPWhSUOJEFfa95LC8n4C0s5p01M0YsiU6CQA4N4
+http://imageshack.com/a/img924/3604/yDcf6P.jpg
 
 •Caso de uso empresa 
 
-https://photos.google.com/album/AF1QipOcS2sBm9pVXNVYFTcB68j8z5NWrENlyydWOQ4A/photo/AF1QipN4Oka46h0oVDJWT8e7NMK4AcCZH7YEu2vDSjYH
+http://imageshack.com/a/img923/931/gDoHyE.jpg
 
 •Caso de uso sistema
 
-https://photos.google.com/album/AF1QipO701XCOMFUuSCHP0PpnzLYpZe_RNrw_F-dl6SC/photo/AF1QipNbu_fNkfL-Pj9hNNCLWNJgSb8pge3PfmUTrMFP
+http://imageshack.com/a/img924/6962/azhGhy.jpg
 
 Diseño de la entrada:
 
 •Login
 
-https://photos.google.com/album/AF1QipPvUZjwZDHqVhuPiyhs1n-nsU6MtgqB-W6ZN3W2/photo/AF1QipOeKJfQwBNe3zF-CzgTsV6Pf6BiwrJEzFlMIAiq
+http://imageshack.com/a/img923/3724/wEfQ3z.jpg
+http://imageshack.com/a/img922/9074/zOMXg4.jpg
 
 Requerimientos no Funcionales
 
@@ -107,29 +108,35 @@ E. Requerimiento de Seguridad
 •	Utilización del sistema de forma correcta
 •	Definir la autenticación o autorización del ingreso de los usuarios al sistema
 
-F. Requerimiento de calidad de Software (usuario)
-•	Disponibilidad
-•	Eficiencia en el manejo de recursos
-•	Flexibilidad para adicionar requerimientos al producto
-•	Integridad
-•	Interoperabilidad
-•	Confiabilidad 
-•	Robustez
-•	Usabilidad: El aplicativo móvil va a ser amigable con el usuario
+F. Requerimiento de calidad de Software (usuario).
+
+•	Disponibilidad.
+•	Eficiencia en el manejo de recursos.
+•	Flexibilidad para adicionar requerimientos al producto.
+•	Integridad.
+•	Interoperabilidad.
+•	Confiabilidad .
+•	Robustez.
+•	Usabilidad: El aplicativo móvil va a ser amigable con el usuario.
 •	Instalación.
 
 G. Requerimiento de Calidad de Software (desarrollador)
-•	Mantenibilidad
-•	Portabilidad
-•	Reusabilidad
-•	Facilitar pruebas
+•	Mantenibilidad.
+•	Portabilidad.
+•	Reusabilidad.
+•	Facilitar pruebas.
 
 H. Requerimiento de operación	
+
 •No aumentar la capacidad funcional
+
 •Restricciones de diseño relacionado con pseudo requerimientos
-	Estilo de arquitectura
-	Plataforma de operación
-	herramientas
-•Restricciones de implementación relacionado con pseudo requerimientos
-	Lenguaje
-	Librerías
+
+	Estilo de arquitectura.
+	Plataforma de operación.
+	herramientas.
+
+•Restricciones de implementación relacionado con pseudo requerimientos.
+
+	Lenguaje.
+	Librerías.
